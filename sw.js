@@ -1,6 +1,6 @@
 /* كاشير المتميز — service worker
    غيّر رقم النسخة عند كل تحديث لـ index.html ليظهر شريط «يوجد تحديث جديد» */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = 'kasher-shell-' + VERSION;
 const RUNTIME = 'kasher-rt-' + VERSION;
 const PRECACHE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png'];
